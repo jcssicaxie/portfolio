@@ -481,7 +481,7 @@ def build_home():
 </section>
 
 <section class="note grid reveal" aria-labelledby="note-title">
-  <p class="label note-label" id="note-title">A note from Jessica</p>
+  <p class="label note-label" id="note-title">A note from me</p>
   <figure class="note-portrait">{img(SITE['about_portrait'], SITE['about_portrait_alt'], '', '(min-width: 64rem) 22vw, 60vw')}</figure>
   <blockquote class="note-text"><p>{SITE['about_short']}</p></blockquote>
   <div class="note-side">
