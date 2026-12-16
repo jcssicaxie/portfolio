@@ -190,6 +190,269 @@
   ],
   "projects": [
     {
+      "slug": "zhangzhang-ni-hao",
+      "title": "Zhang Zhang &times; Ni Hao",
+      "subtitle": "A T-shirt campaign shoot",
+      "index_title": "Zhang Zhang &times; Ni Hao",
+      "year": "2026",
+      "discipline": "fashion",
+      "label": "Production",
+      "meta": [
+        [
+          "Role",
+          "Production"
+        ],
+        [
+          "For",
+          "<a href=\"https://www.instagram.com/zhangzhangofficial/\" target=\"_blank\" rel=\"noopener\">@zhangzhangofficial</a>"
+        ],
+        [
+          "Shoot",
+          "15 November 2026, Studio Svitlo, Amsterdam"
+        ],
+        [
+          "Format",
+          "Campaign, e-commerce &amp; social media content"
+        ]
+      ],
+      "lead": "A campaign shoot for Zhang Zhang&rsquo;s &ldquo;Ni hao&rdquo; T-shirt: a tee for every Asian who has been put in a box, mislabelled, or expected to just smile and take it. I was the producer.",
+      "body": [
+        "Different faces, different Asian ethnicities, because we are not one thing. In one day at Studio Svitlo we shot close-ups and full-body photos and videos per model, analogue and Polaroid shots, an e-commerce shoot with six models, and social media content.",
+        "The production deck holds the call sheet, the schedule per photographer and videographer, the shot lists and the team. The tee dropped on 5 December, with a pop-up at Zeedijk 128 in Amsterdam: clothes, food and music."
+      ],
+      "cover_style": "portrait",
+      "cover": [
+        "images/ZhangZhangshoot/Poster.jpg",
+        "Pop-up poster: a model in the black tee reading &ldquo;Ni hao&rdquo; bitch, I&rsquo;m (not) Chinese, with the date and address of the pop-up"
+      ],
+      "thumb": "images/ZhangZhangshoot/JungCampaign.jpg",
+      "docs": [
+        [
+          "documents/Zhang_ZhangXNihao.pdf",
+          "view the production deck",
+          "EN"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "label": "Campaign",
+          "text": "Full-body portraits of some of the models in the tee, against a white backdrop."
+        },
+        {
+          "type": "pair",
+          "ratio": "6-6",
+          "items": [
+            [
+              "images/ZhangZhangshoot/TonyCampaign2.jpg",
+              "Tony in the black tee and wide black trousers, facing the camera",
+              "Tony"
+            ],
+            [
+              "images/ZhangZhangshoot/JungCampaign.jpg",
+              "Junga in the fitted black tee and black trousers, facing the camera",
+              "Junga"
+            ]
+          ]
+        },
+        {
+          "type": "trio",
+          "items": [
+            [
+              "images/ZhangZhangshoot/JayCampaign.jpg",
+              "Jay in the black tee with a leather bag, turned slightly to the side",
+              "Jay"
+            ],
+            [
+              "images/ZhangZhangshoot/KeithCampaign.jpg",
+              "Keith in the black tee and wide black trousers, facing the camera",
+              "Keith"
+            ],
+            [
+              "images/ZhangZhangshoot/MaiCampaign.jpg",
+              "Mai in the black tee, black skirt and knee-high boots, turned slightly to the side",
+              "Mai"
+            ]
+          ]
+        },
+        {
+          "type": "pair",
+          "ratio": "6-6",
+          "stagger": true,
+          "items": [
+            [
+              "images/ZhangZhangshoot/TonyCampaign.jpg",
+              "Tony in the tee, seen from the side",
+              "Tony"
+            ],
+            [
+              "images/ZhangZhangshoot/JungaCampaign2.jpg",
+              "Junga in the tee, seen from the side",
+              "Junga"
+            ]
+          ]
+        },
+        {
+          "type": "pair",
+          "ratio": "6-6",
+          "items": [
+            [
+              "images/ZhangZhangshoot/JayCampaign2.jpg",
+              "Jay in the tee, facing the camera",
+              "Jay"
+            ],
+            [
+              "images/ZhangZhangshoot/MaiCampaign2.jpg",
+              "Mai in the tee, facing the camera",
+              "Mai"
+            ]
+          ]
+        },
+        {
+          "type": "offset",
+          "side": "right",
+          "items": [
+            [
+              "images/ZhangZhangshoot/Poster2.jpg",
+              "Pop-up poster with a red border: December 5th, 12pm till 7pm, Zeedijk 128, Amsterdam",
+              "Pop-up poster, 5 December"
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "label": "Behind the scenes",
+          "text": "On set at Studio Svitlo, 15 November."
+        },
+        {
+          "type": "full",
+          "items": [
+            [
+              "images/ZhangZhangshoot/bts/IMG_0464.jpg",
+              "Five models in the tee lined up on a checkered floor in the studio",
+              "The line-up"
+            ]
+          ]
+        },
+        {
+          "type": "pair",
+          "ratio": "6-6",
+          "items": [
+            [
+              "images/ZhangZhangshoot/bts/IMG_0472.jpg",
+              "A model in front of the white backdrop while the crew sets up",
+              "Close-ups"
+            ],
+            [
+              "images/ZhangZhangshoot/bts/IMG_0473.jpg",
+              "Crew members filming and photographing a model on their phones",
+              "Social media content"
+            ]
+          ]
+        },
+        {
+          "type": "match",
+          "items": [
+            [
+              "images/ZhangZhangshoot/bts/IMG_0476.jpg",
+              "Models stretching their arms out in a circle between takes",
+              ""
+            ],
+            [
+              "images/ZhangZhangshoot/IMG_2669.JPG",
+              "Stylists going through the clothing rack",
+              ""
+            ],
+            [
+              "images/ZhangZhangshoot/bts/IMG_2877.jpg",
+              "A phone on a gimbal filming a model, next to the camera",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "offset",
+          "side": "left",
+          "items": [
+            [
+              "images/ZhangZhangshoot/bts/IMG_0462.jpg",
+              "A rail of black tees ready for the shoot",
+              "Ready to shoot"
+            ]
+          ]
+        },
+        {
+          "type": "credits"
+        }
+      ],
+      "credits": [
+        [
+          "Team",
+          [
+            [
+              "Director",
+              [
+                "<a href=\"https://www.instagram.com/zhangjiahaozhang/\" target=\"_blank\" rel=\"noopener\">@zhangjiahaozhang</a>"
+              ]
+            ],
+            [
+              "DOP",
+              [
+                "<a href=\"https://www.instagram.com/ch3llbe/\" target=\"_blank\" rel=\"noopener\">@ch3llbe</a>"
+              ]
+            ],
+            [
+              "Assistant videographer",
+              [
+                "<a href=\"https://www.instagram.com/nate.nsa/\" target=\"_blank\" rel=\"noopener\">@nate.nsa</a>"
+              ]
+            ],
+            [
+              "Photography",
+              [
+                "<a href=\"https://www.instagram.com/bylambui/\" target=\"_blank\" rel=\"noopener\">@bylambui</a>",
+                "<a href=\"https://www.instagram.com/naijawes/\" target=\"_blank\" rel=\"noopener\">@naijawes</a>"
+              ]
+            ],
+            [
+              "Production",
+              [
+                "Jessica Xie"
+              ]
+            ],
+            [
+              "Styling",
+              [
+                "<a href=\"https://www.instagram.com/a.thi.taya/\" target=\"_blank\" rel=\"noopener\">@a.thi.taya</a>",
+                "<a href=\"https://www.instagram.com/myfriendleah/\" target=\"_blank\" rel=\"noopener\">@myfriendleah</a>"
+              ]
+            ]
+          ]
+        ],
+        [
+          "Models",
+          [
+            [
+              "",
+              [
+                "<a href=\"https://www.instagram.com/tonytrqn/\" target=\"_blank\" rel=\"noopener\">@tonytrqn</a>",
+                "<a href=\"https://www.instagram.com/jungasonn/\" target=\"_blank\" rel=\"noopener\">@jungasonn</a>",
+                "<a href=\"https://www.instagram.com/xtlstl/\" target=\"_blank\" rel=\"noopener\">@xtlstl</a>",
+                "<a href=\"https://www.instagram.com/youuukuuu/\" target=\"_blank\" rel=\"noopener\">@youuukuuu</a>",
+                "<a href=\"https://www.instagram.com/tgctrann/\" target=\"_blank\" rel=\"noopener\">@tgctrann</a>",
+                "<a href=\"https://www.instagram.com/338l0/\" target=\"_blank\" rel=\"noopener\">@338l0</a>",
+                "<a href=\"https://www.instagram.com/jayphira/\" target=\"_blank\" rel=\"noopener\">@jayphira</a>",
+                "<a href=\"https://www.instagram.com/keithlw_/\" target=\"_blank\" rel=\"noopener\">@keithlw_</a>",
+                "<a href=\"https://www.instagram.com/youranimeprincess/\" target=\"_blank\" rel=\"noopener\">@youranimeprincess</a>",
+                "<a href=\"https://www.instagram.com/sydneyoei/\" target=\"_blank\" rel=\"noopener\">@sydneyoei</a>",
+                "<a href=\"https://www.instagram.com/quint.vdknaap/\" target=\"_blank\" rel=\"noopener\">@quint.vdknaap</a>"
+              ]
+            ]
+          ]
+        ]
+      ]
+    },
+    {
       "slug": "cult-classics",
       "title": "Cult Classics",
       "subtitle": "An unpublished visual story for Garment Magazine",
