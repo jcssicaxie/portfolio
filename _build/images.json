@@ -363,18 +363,6 @@
    2000
   ]
  },
- "images/aboutimgs/about.jpg": {
-  "alpha": false,
-  "h": 3659,
-  "key": "aboutimgs-about",
-  "sig": "1752829-64f426dfd819",
-  "w": 3659,
-  "widths": [
-   640,
-   1200,
-   2000
-  ]
- },
  "images/aboutimgs/about10.png": {
   "alpha": true,
   "h": 750,
