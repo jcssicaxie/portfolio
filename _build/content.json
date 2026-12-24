@@ -337,6 +337,46 @@
           ]
         },
         {
+          "type": "heading",
+          "label": "Behind the scenes",
+          "text": "On set in Yuni&rsquo;s apartment, 4 December."
+        },
+        {
+          "type": "offset",
+          "side": "center",
+          "items": [
+            {
+              "video": "images/YuniqSipnBloom/bts/sipnbloom-bts2.mp4",
+              "alt": "Behind the scenes: a close-up of the model in the make-up look"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "items": [
+            [
+              "images/YuniqSipnBloom/bts/IMG_0775.jpg",
+              "The photographer shooting the model on the white bed, a laptop on the floor",
+              ""
+            ],
+            [
+              "images/YuniqSipnBloom/IMG_1130.JPG",
+              "The team on the bed reviewing shots, the model sitting in front of the white sheet",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "offset",
+          "side": "center",
+          "items": [
+            {
+              "video": "images/YuniqSipnBloom/bts/sipnbloom-bts1.mp4",
+              "alt": "Behind the scenes: the team waving and posing together at the end of the day"
+            }
+          ]
+        },
+        {
           "type": "credits"
         }
       ],

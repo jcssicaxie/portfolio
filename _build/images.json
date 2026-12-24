@@ -154,6 +154,30 @@
    2000
   ]
  },
+ "images/YuniqSipnBloom/IMG_1130.JPG": {
+  "alpha": false,
+  "h": 1536,
+  "key": "yuniqsipnbloom-img-1130",
+  "sig": "856047-186f07034646",
+  "w": 2048,
+  "widths": [
+   640,
+   1200,
+   2000
+  ]
+ },
+ "images/YuniqSipnBloom/bts/IMG_0775.jpg": {
+  "alpha": false,
+  "h": 3200,
+  "key": "yuniqsipnbloom-bts-img-0775",
+  "sig": "1153298-19c241890ccb",
+  "w": 2400,
+  "widths": [
+   640,
+   1200,
+   2000
+  ]
+ },
  "images/ZhangZhangshoot/IMG_2669.JPG": {
   "alpha": false,
   "h": 5120,
@@ -2327,6 +2351,16 @@
    1200,
    1499
   ]
+ },
+ "video:images/YuniqSipnBloom/bts/sipnbloom-bts1.mp4": {
+  "h": 720,
+  "poster": "yuniqsipnbloom-bts-sipnbloom-bts1-poster.webp",
+  "w": 1280
+ },
+ "video:images/YuniqSipnBloom/bts/sipnbloom-bts2.mp4": {
+  "h": 960,
+  "poster": "yuniqsipnbloom-bts-sipnbloom-bts2-poster.webp",
+  "w": 1280
  },
  "video:images/fashion/cult-classics/cultclassics-bts1.mp4": {
   "h": 854,
