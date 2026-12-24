@@ -89,7 +89,10 @@ def file_sig(src: str) -> str | None:
     if not path.exists():
         return None
     import hashlib
-    return f"{path.stat().st_size}-{hashlib.sha1(path.read_bytes()).hexdigest()[:12]}"
+    try:
+        return f"{path.stat().st_size}-{hashlib.sha1(path.read_bytes()).hexdigest()[:12]}"
+    except OSError:
+        return None  # e.g. iCloud has offloaded the original: keep the existing WebP files
 
 
 def ensure_image(src: str) -> dict | None:

@@ -190,6 +190,209 @@
   ],
   "projects": [
     {
+      "slug": "sip-and-bloom",
+      "title": "Sip &amp; Bloom",
+      "subtitle": "An editorial for YUNIQ",
+      "index_title": "Sip &amp; Bloom",
+      "year": "2026",
+      "discipline": "fashion",
+      "label": "Production",
+      "meta": [
+        [
+          "Role",
+          "Production &amp; set design"
+        ],
+        [
+          "For",
+          "<a href=\"https://www.instagram.com/yuniq.brand/\" target=\"_blank\" rel=\"noopener\">@yuniq.brand</a>"
+        ],
+        [
+          "Shoot",
+          "4 December 2026, Rotterdam"
+        ],
+        [
+          "Format",
+          "Editorial, polaroids, stop-motion &amp; BTS"
+        ]
+      ],
+      "lead": "Sip &amp; Bloom is an editorial for YUNIQ about flowers that don&rsquo;t only belong to spring: in winter they are dried and steeped into tea. I did the production and the set design.",
+      "body": [
+        "Beauty in the worn, the burnt and the unfinished: distressed, lived-in pieces, flowers that fade at the edges and a slow afternoon of tea at home. Every image had to feel authentic and unposed.",
+        "We shot in one day in Yuni&rsquo;s apartment. I planned the schedule and built the sets: a living room with a sewing machine, a clothing rack draped in a white sheet and a mattress where the couch used to be, and a hallway with a big mirror."
+      ],
+      "cover": [
+        "images/YuniqSipnBloom/970804116_17973901332216172_1748998724959019930_n.jpg",
+        "The model in a black dress with grey fabric flowers, leaning on a table with a sewing machine and a clothing rack",
+        ""
+      ],
+      "thumb": "images/YuniqSipnBloom/966506017_17973901005216172_116273783682997756_n.jpg",
+      "docs": [
+        [
+          "documents/Sip-n-Bloom_production.pdf",
+          "view the production deck",
+          "EN"
+        ]
+      ],
+      "blocks": [
+        {
+          "type": "pair",
+          "ratio": "6-6",
+          "items": [
+            [
+              "images/YuniqSipnBloom/959082317_17973901059216172_318132106100565419_n.jpg",
+              "Close-up of the make-up: black feathered lashes with small fabric petals",
+              "Make-up look by Masha"
+            ],
+            [
+              "images/YuniqSipnBloom/968977315_17973901119216172_7214984271998610565_n.jpg",
+              "Close-up of the make-up, looking into the camera",
+              "Make-up look by Masha"
+            ]
+          ]
+        },
+        {
+          "type": "full",
+          "items": [
+            [
+              "images/YuniqSipnBloom/982450525_17973900522216172_1712978314559663765_n.jpg",
+              "The model lying on white sheets, fabric flowers on her dress and around her eyes",
+              "On the bed"
+            ]
+          ]
+        },
+        {
+          "type": "pair",
+          "ratio": "6-6",
+          "stagger": true,
+          "items": [
+            [
+              "images/YuniqSipnBloom/979936537_17973900549216172_7653198640570040254_n.jpg",
+              "The model standing against a white wall in the flower dress",
+              "Living room set"
+            ],
+            [
+              "images/YuniqSipnBloom/983039833_17973901356216172_9081467512680958310_n.jpg",
+              "The model leaning over the sewing table next to the clothing rack",
+              "Living room set"
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "label": "Set design",
+          "text": "A sewing machine, a clothing rack with a white sheet, and a mattress where the couch used to be."
+        },
+        {
+          "type": "offset",
+          "side": "right",
+          "items": [
+            [
+              "images/YuniqSipnBloom/962213261_17973765486216172_3478413495123541439_n.jpg",
+              "The model behind a sewing machine, a glass teapot with flower tea in front of her",
+              "Tea at the sewing machine"
+            ]
+          ]
+        },
+        {
+          "type": "pair",
+          "ratio": "6-6",
+          "items": [
+            [
+              "images/YuniqSipnBloom/958838353_17973764892216172_9221042129008475099_n.jpg",
+              "The model in a black dress lying on a rug in front of the white bed",
+              "Natural look"
+            ],
+            [
+              "images/YuniqSipnBloom/963955128_17973764922216172_4180516765333890400_n.jpg",
+              "The model lying on the white bed, arms above her head",
+              "Natural look"
+            ]
+          ]
+        },
+        {
+          "type": "offset",
+          "side": "left",
+          "items": [
+            [
+              "images/YuniqSipnBloom/966506017_17973901005216172_116273783682997756_n.jpg",
+              "The model in a white cap resting her chin on her hand, white fabric spread around her",
+              "Natural look"
+            ]
+          ]
+        },
+        {
+          "type": "pair",
+          "ratio": "6-6",
+          "items": [
+            [
+              "images/YuniqSipnBloom/972856323_17973900957216172_8932609690420299303_n.jpg",
+              "A glass cup with fabric petals on white sheets",
+              "Petals in the tea"
+            ],
+            [
+              "images/YuniqSipnBloom/982232421_17973901026216172_6235835194804981591_n.jpg",
+              "Five polaroids from the shoot laid out on white sheets",
+              "Polaroids"
+            ]
+          ]
+        },
+        {
+          "type": "credits"
+        }
+      ],
+      "credits": [
+        [
+          "Team",
+          [
+            [
+              "Creative direction",
+              [
+                "<a href=\"https://www.instagram.com/y.uni_que/\" target=\"_blank\" rel=\"noopener\">@y.uni_que</a>"
+              ]
+            ],
+            [
+              "Design",
+              [
+                "<a href=\"https://www.instagram.com/y.uni_que/\" target=\"_blank\" rel=\"noopener\">@y.uni_que</a>"
+              ]
+            ],
+            [
+              "MUA",
+              [
+                "<a href=\"https://www.instagram.com/m.lightstep/\" target=\"_blank\" rel=\"noopener\">@m.lightstep</a>"
+              ]
+            ],
+            [
+              "Model",
+              [
+                "<a href=\"https://www.instagram.com/emma.galogaza/\" target=\"_blank\" rel=\"noopener\">@emma.galogaza</a>"
+              ]
+            ],
+            [
+              "Photography",
+              [
+                "<a href=\"https://www.instagram.com/yarenozcnn/\" target=\"_blank\" rel=\"noopener\">@yarenozcnn</a>"
+              ]
+            ],
+            [
+              "PA",
+              [
+                "Jessica Xie",
+                "<a href=\"https://www.instagram.com/dionbrgh/\" target=\"_blank\" rel=\"noopener\">@dionbrgh</a>",
+                "<a href=\"https://www.instagram.com/hhieu.vo/\" target=\"_blank\" rel=\"noopener\">@hhieu.vo</a>"
+              ]
+            ],
+            [
+              "BTS",
+              [
+                "<a href=\"https://www.instagram.com/elisk.nl/\" target=\"_blank\" rel=\"noopener\">@elisk.nl</a>"
+              ]
+            ]
+          ]
+        ]
+      ]
+    },
+    {
       "slug": "zhangzhang-ni-hao",
       "title": "Zhang Zhang &times; Ni Hao",
       "subtitle": "A T-shirt campaign shoot",
